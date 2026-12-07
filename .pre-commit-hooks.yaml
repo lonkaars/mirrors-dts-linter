@@ -1,0 +1,10 @@
+-   id: dts-linter
+    name: 'dts-linter'
+    description: ''
+    entry: dts-linter
+    language: node
+    'files': .*\.(dts|dtsi|overlay|keymap)$
+    args: ["--format"]
+    require_serial: false
+    additional_dependencies: ["dts-linter@0.5.3"]
+    minimum_pre_commit_version: '0'
