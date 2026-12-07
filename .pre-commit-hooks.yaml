@@ -6,5 +6,5 @@
     'files': .*\.(dts|dtsi|overlay|keymap)$
     args: ["--format"]
     require_serial: false
-    additional_dependencies: ["dts-linter@0.5.3"]
+    additional_dependencies: ["dts-linter@0.6.0"]
     minimum_pre_commit_version: '0'
